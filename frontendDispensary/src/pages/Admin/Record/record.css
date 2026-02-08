@@ -1,0 +1,34 @@
+.records{
+    background-color: whitesmoke;
+    padding: 80px 120px;
+}
+
+.record-date-block{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size: 25px;
+}
+
+.record-date-year{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.record-year{
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid;
+    &:hover{
+        background-color: #255674;
+        color: white;
+        cursor: pointer;
+    }
+}
+
+.active-stats{
+    background-color: #255674;
+    color: white;
+}

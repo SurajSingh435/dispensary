@@ -1,0 +1,54 @@
+.student-dashboard{
+    margin: 80px 120px;
+}
+
+.student-info{
+    display: flex;
+    justify-content: space-between;
+}
+
+.welcome-user{
+    font-size: 32px;
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 6px, rgba(0,0,0,0.23) 0px 3px 6px;
+    width: fit-content;
+    padding: 12px 22px;
+    border-radius: 5px;
+    user-select: none;
+}
+
+.welcome-user span{
+    color: #255674;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.student-data{
+    width: 40%;
+    margin-top: 70px;
+}
+
+.student-data-header{
+    background-color: #255674;
+    border-radius: 5px;
+    padding: 7px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.student-header-title{
+    font-size: 28px;
+}
+
+.student-row-items{
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 6px, rgba(0,0,0,0.23) 0px 3px 6px;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+.student-row-item{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px ;
+}

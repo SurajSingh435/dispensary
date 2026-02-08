@@ -1,0 +1,111 @@
+.medicine-suggestion-block{
+    position: relative;
+    margin-top: 25px;
+}
+
+.report-drpdown{
+    position: absolute;
+    background-color: white;
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 6px, rgba(0,0,0,.23) 0px 3px 6px;
+    width: 45%;
+}
+
+.report-medicine-drpdown{
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 1;
+    &:hover{
+        background-color: #255674;
+        color: white;
+    }
+}
+
+.report-form-rows{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.report-form-header{
+    display: flex;
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 6px, rgba(0,0,0,.23) 0px 3px 6px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #255674;
+    color: white;
+    justify-content: space-between;
+    height: 60px;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 22px;
+    text-align: center;
+    align-content: center;
+}
+
+.report-form-row-block
+{
+    margin-top: 5px;
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 6px, rgba(0,0,0,.23) 0px 3px 6px;
+    padding: 10px 10px;
+    gap: 2px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    justify-content: space-between;
+    max-height: 220px;
+    min-height: 30px ;
+    overflow-y: auto;
+}
+
+.report-form-row{
+    align-content: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    justify-content: space-between;
+    font-size: 22px;
+}
+
+.delete-icon{
+    color: #255674;
+    cursor: pointer;
+    &:hover{
+        color: red;;
+    }
+}
+
+.input-table{
+    height: 25px;
+    width: 70px;
+    box-sizing: border-box;
+    font-size: 24px;
+}
+
+.col-1-rm{
+    width: 160px;
+}
+.col-2-rm{
+    width: 140px;
+}
+.col-3-rm{
+    width: 140px;
+}
+
+.modal-submit{
+    margin-top: 15px;
+    font-size: 22px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #255674;color: white;
+    cursor: pointer;
+    width: fit-content;
+    border-radius: 5px;
+    &:hover{
+        background-color: #2398dc;
+    }
+}

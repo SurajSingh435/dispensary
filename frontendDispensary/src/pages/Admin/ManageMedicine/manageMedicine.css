@@ -1,0 +1,53 @@
+/* box-shadow: rgba(0,0,0,0.16) 0px 3px 6px rgba(0,0,0,.23) 0px 3px 6px; */
+
+.manageMedicine{
+    padding: 80px 120px;
+    background-color: whitesmoke;
+}
+
+.go-back{
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #255674;
+    font-weight: 600;
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.top-manage-medicine{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.add-manage-medicine{
+    padding: 10px 20px;
+    height: 30px;
+    width: 40px;
+    align-content: center;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: #255674;
+    color: white;
+    &:hover{
+        background-color: #3c98dc;
+    }
+    font-size: 24px;
+}
+
+.manageMedicine-card{
+    background-color: white;
+    padding: 25px;
+    box-shadow: rgba(0,0,0,0.16) 0px 3px 6px, rgba(0,0,0,.23) 0px 3px 6px; 
+    margin-top: 65px;
+}
+
+.le{
+    margin-left: 60px;
+}
+
